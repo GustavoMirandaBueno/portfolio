@@ -164,7 +164,7 @@ function contarNumeros(){
   const grid = document.getElementById('statsGrid');
   if(!grid) return;
   const instituicoes = new Set(cursos.map(c => c.instituicao)).size;
-  const valores = { cursos: cursos.length, instituicoes, projetos: window.PORTFOLIO_PROJECT_FOLDERS?.length || 3, idiomas: 2 };
+  const valores = { cursos: cursos.length, instituicoes, projetos: 2, idiomas: 2 };
   grid.querySelectorAll('[data-stat]').forEach(el => { el.dataset.target = valores[el.dataset.stat] ?? 0 });
 
   const reduzido = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -275,8 +275,6 @@ async function carregarProjetos(){
     const visualConfig = projeto.visual || {};
     const cores = visualConfig.colors || {};
     const card = criar('article', 'project-card interactive-card gold-accent');
-    card.dataset.featured = projeto.featured ? 'true' : 'false';
-    card.dataset.category = projeto.category || 'Outros';
     if(cores.accent){ card.style.setProperty('--project-accent', cores.accent); card.style.setProperty('--accent', cores.accent) }
     if(cores.secondary){ card.style.setProperty('--project-secondary', cores.secondary); card.style.setProperty('--accent-2', cores.secondary) }
 
@@ -382,31 +380,6 @@ async function carregarProjetos(){
 
   lista.replaceChildren(fragmento);
   lista.setAttribute('aria-busy', 'false');
-
-  const controles = document.getElementById('projectViewControls');
-  const status = document.getElementById('projectViewStatus');
-  const aplicarVisualizacao = modo => {
-    const somenteDestaques = modo !== 'all';
-    const cards = [...lista.querySelectorAll('.project-card')];
-    cards.forEach(card => { card.hidden = somenteDestaques && card.dataset.featured !== 'true' });
-    const visiveis = cards.filter(card => !card.hidden).length;
-    if(status) status.textContent = somenteDestaques
-      ? `${visiveis} projetos em destaque de ${cards.length} disponíveis`
-      : `${cards.length} projetos disponíveis para explorar`;
-    controles?.querySelectorAll('[data-project-view]').forEach(botao => {
-      const ativo = botao.dataset.projectView === modo;
-      botao.classList.toggle('is-active', ativo);
-      botao.setAttribute('aria-pressed', String(ativo));
-    });
-  };
-  if(controles && !controles.dataset.ready){
-    controles.dataset.ready = 'true';
-    controles.addEventListener('click', evento => {
-      const botao = evento.target.closest('[data-project-view]');
-      if(botao) aplicarVisualizacao(botao.dataset.projectView);
-    });
-  }
-  aplicarVisualizacao('featured');
 
   const contador = document.querySelector('[data-stat="projetos"]');
   if(contador){
