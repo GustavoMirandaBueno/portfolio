@@ -1,197 +1,136 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0a0f1b">
-  <title>Gustavo Miranda Bueno — Estágio ou Jovem Aprendiz</title>
-  <meta name="description" content="Portfólio profissional de Gustavo Miranda Bueno, candidato a oportunidades de estágio ou Jovem Aprendiz em Aparecida de Goiânia, Goiás.">
-  <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://gustavomirandabueno.github.io/portfolio/">
-  <meta property="og:type" content="profile">
-  <meta property="og:locale" content="pt_BR">
-  <meta property="og:title" content="Gustavo Miranda Bueno — Estágio ou Jovem Aprendiz">
-  <meta property="og:description" content="Conheça meu perfil, habilidades, formação e cursos. Disponível para minha primeira oportunidade profissional.">
-  <meta property="og:url" content="https://gustavomirandabueno.github.io/portfolio/">
-  <meta property="og:image" content="https://gustavomirandabueno.github.io/portfolio/assets/foto-gustavo-profissional-v5.png">
-  <meta property="og:image:alt" content="Foto de Gustavo Miranda Bueno">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="shortcut icon" type="image/x-icon" href="favicon.ico?v=5">
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png?v=5">
-  <link rel="icon" type="image/png" sizes="512x512" href="./assets/favicon.png?v=5">
-  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png?v=5">
-  <meta name="apple-mobile-web-app-title" content="Gustavo M. Bueno">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-  <link rel="stylesheet" href="style.css?v=20260805-final-modular-2">
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Person","name":"Gustavo Miranda Bueno","jobTitle":"Candidato a estágio ou Jovem Aprendiz","email":"mailto:gustavomirandabueno@icloud.com","telephone":"+55 64 99241-1873","address":{"@type":"PostalAddress","addressLocality":"Aparecida de Goiânia","addressRegion":"GO","addressCountry":"BR"},"knowsAbout":["Administração","Atendimento ao cliente","Finanças","Microsoft Office","HTML","CSS","JavaScript","SQL","Python","Java","Criação de sites","Inglês intermediário/avançado"]}
-  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Gustavo Miranda Bueno — Portfólio</title>
+  <meta name="description" content="Perfil, formação e cursos de Gustavo Miranda Bueno. Em busca da primeira oportunidade de estágio ou como Jovem Aprendiz em Aparecida de Goiânia, GO.">
+  <link rel="icon" type="image/svg+xml" href="imgs/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
-<body>
-  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
-  <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
-  <div class="ambient ambient--one" aria-hidden="true"></div>
-  <div class="ambient ambient--two" aria-hidden="true"></div>
-  <div class="light-particles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-  <div class="grain" aria-hidden="true"></div>
-
-  <nav class="nav" id="nav">
-    <a href="#topo" class="nav__brand" aria-label="Voltar ao início">GM<span>.</span></a>
-    <button class="nav__toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
-    <ul class="nav__links" id="navLinks">
-      <li><a href="#sobre" data-nav>Sobre</a></li>
-      <li><a href="#formacao" data-nav>Formação</a></li>
-      <li><a href="#habilidades" data-nav>Habilidades</a></li>
-      <li><a href="#cursos" data-nav>Cursos</a></li>
-      <li><a href="#contato" class="nav__cta" data-nav>Contato</a></li>
-    </ul>
-  </nav>
-
-  <header class="hero" id="topo">
-    <div class="hero__glow" id="heroGlow" aria-hidden="true"></div>
-    <div class="hero__inner">
-      <div class="hero__text">
-        <p class="eyebrow" data-reveal><span></span> Meu portfólio online</p>
-        <h1 data-reveal>Gustavo Miranda<br><em>Bueno</em></h1>
-        <p class="hero__role" data-reveal>Estágio ou Jovem Aprendiz <span>•</span> Aparecida de Goiânia, GO</p>
-        <p class="hero__pitch" data-reveal>Organização, tecnologia e vontade de aprender reunidas em um perfil preparado para a primeira oportunidade profissional.</p>
-        <div class="hero__actions" data-reveal>
-          <a class="btn btn--primary magnetic" href="#contato"><i class="bi bi-chat-dots-fill" aria-hidden="true"></i> Entrar em contato <i class="bi bi-arrow-up-right btn__arrow" aria-hidden="true"></i></a>
-          <a class="btn btn--ghost magnetic" href="#cursos"><i class="bi bi-compass" aria-hidden="true"></i> Explorar currículo <i class="bi bi-arrow-down btn__arrow" aria-hidden="true"></i></a>
-        </div>
-        <div class="hero__micro" data-reveal>
-          <span class="status-dot"></span>
-          Disponível para oportunidades de estágio ou como Jovem Aprendiz
-        </div>
-      </div>
-
-      <div class="hero__photo" data-reveal>
-        <div class="photo-orbit" aria-hidden="true"><span></span><span></span><span></span></div>
-        <div class="photo-orbit photo-orbit--outer" aria-hidden="true"><span></span><span></span><span></span></div>
-        <div class="photo-frame" id="photoFrame">
-          <img src="assets/foto-gustavo-profissional-v5.png" alt="Foto de Gustavo Miranda Bueno em um ambiente profissional ao ar livre" width="1254" height="1254" loading="eager" decoding="async">
-          <div class="photo-fallback" aria-hidden="true"><strong>GM</strong></div>
-          <div class="photo-frame__shine" aria-hidden="true"></div>
-        </div>
-        <div class="photo-tag photo-tag--top">Tecnologia</div>
-        <div class="photo-tag photo-tag--bottom">Administração</div>
-        <div class="photo-tag photo-tag--java">Java</div>
-        <div class="photo-tag photo-tag--english">Inglês</div>
-        <div class="photo-tag photo-tag--web">Web</div>
-        <div class="photo-tag photo-tag--team">Organização</div>
-      </div>
+<body id="topo">
+  <a href="#principal" class="skip">Ir para o conteúdo</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M3 5c4-1 7 0 9 2 2-2 5-3 9-2v14c-4-1-7 0-9 2-2-2-5-3-9-2ZM12 7v14"/></symbol>
+    <symbol id="bag" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5c0-1 1-2 2-2h4c1 0 2 1 2 2v2M3 12c5 3 13 3 18 0m-9 1v3"/></symbol>
+    <symbol id="stack" viewBox="0 0 24 24"><path d="m2 8 10-5 10 5-10 5ZM3 12l9 5 9-5M3 16l9 5 9-5"/></symbol>
+    <symbol id="screen" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="13" rx="1.5"/><path d="M12 17v4m-5 0h10"/></symbol>
+    <symbol id="team" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M2 20v-2a7 7 0 0 1 14 0v2m0-15a3 3 0 0 1 0 6m3 2c2 1 3 3 3 6"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="spark" viewBox="0 0 32 32"><path d="M16 1v30M1 16h30M5.4 5.4l21.2 21.2M5.4 26.6 26.6 5.4"/></symbol>
+  </svg>
+  <header class="masthead">
+    <div class="wrap mast-inner">
+      <a href="#topo" class="brand" aria-label="Gustavo Bueno, início"><img src="imgs/favicon.svg" width="36" height="36" alt="">Gustavo Bueno<span aria-hidden="true">.</span></a>
+      <button type="button" class="menu-button" id="menu-button" aria-controls="navegacao" aria-expanded="false" aria-label="Abrir menu"><svg class="icon" aria-hidden="true"><use href="#menu"/></svg></button>
+      <nav id="navegacao" aria-label="Navegação principal">
+        <a href="#sobre">Sobre</a><a href="#formacao">Formação</a><a href="#habilidades">Habilidades</a><a href="#cursos">Cursos</a>
+        <a class="nav-contact" href="#contato">Contato <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+      </nav>
     </div>
-    <a class="scroll-cue" href="#sobre" aria-label="Rolar para a seção Sobre"><span></span> role para conhecer</a>
   </header>
-
-  <main id="conteudo">
-    <section class="section" id="sobre" data-reveal>
-      <div class="section__head">
-        <h2>Quem eu sou</h2>
-      </div>
-      <div class="section__content section__content--split about-panel interactive-card gold-accent">
-        <p class="lead">Sou dedicado, responsável e organizado. Tenho facilidade para aprender, trabalhar em equipe e lidar com novas ferramentas.</p>
-        <p>Busco minha primeira oportunidade de estágio ou como Jovem Aprendiz, com interesse nas áreas administrativa, de atendimento ou tecnologia. Quero aprender com a equipe e contribuir com atenção, respeito, organização e comprometimento.</p>
-      </div>
-      <aside class="recruiter-view" aria-label="Resumo profissional para recrutadores">
-        <article><i class="bi bi-lightning-charge-fill" aria-hidden="true"></i><div><h3>Aprendizado rápido</h3><p>Curiosidade, dedicação e facilidade para aprender ferramentas e processos.</p></div></article>
-        <article><i class="bi bi-diagram-3-fill" aria-hidden="true"></i><div><h3>Perfil versátil</h3><p>Interesse por administração, tecnologia e finanças em um mesmo perfil.</p></div></article>
-        <article><i class="bi bi-shield-check" aria-hidden="true"></i><div><h3>Comprometimento</h3><p>Organização, responsabilidade e disposição para crescer junto com a empresa.</p></div></article>
-      </aside>
-    </section>
-
-    <section class="section" id="formacao" data-reveal>
-      <div class="section__head">
-        <h2>Formação acadêmica</h2>
-      </div>
-      <div class="education-card interactive-card gold-accent">
-        <div class="education-card__year"><i class="bi bi-mortarboard-fill" aria-hidden="true"></i><span>Atual</span></div>
-        <div>
-          <h3>Ensino Médio — 1º ano</h3>
-          <p>Colégio Estadual Jaci Abércio Viana</p>
-          <span class="pill">Cursando</span>
+  <main id="principal">
+    <section class="hero wrap" aria-labelledby="nome">
+      <div class="hero-text">
+        <p class="availability"><span aria-hidden="true"></span>Disponível para oportunidades</p>
+        <h1 id="nome">Gustavo<br><em>Miranda Bueno</em><span aria-hidden="true">.</span></h1>
+        <p class="intro">Busco minha primeira oportunidade de <strong>estágio</strong> ou como <strong>Jovem Aprendiz</strong> nas áreas de administração, atendimento ou tecnologia.</p>
+        <div class="actions">
+          <a class="button primary" href="curriculo.pdf" download="Curriculo-Gustavo-Miranda-Bueno.pdf"><svg class="icon" aria-hidden="true"><use href="#download"/></svg> Baixar currículo</a>
+          <a class="button secondary" href="#contato">Entrar em contato <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
         </div>
       </div>
+      <div class="portrait-board">
+        <i class="crop tl" aria-hidden="true"></i><i class="crop tr" aria-hidden="true"></i><i class="crop bl" aria-hidden="true"></i><i class="crop br" aria-hidden="true"></i>
+        <figure class="portrait">
+          <img src="imgs/gustavo.webp" width="960" height="889" fetchpriority="high" alt="Gustavo de óculos e camisa escura, ao ar livre.">
+          <figcaption><span>Gustavo M. Bueno</span><svg class="asterisk" aria-hidden="true"><use href="#spark"/></svg></figcaption>
+        </figure>
+      </div>
     </section>
-
-    <section class="section" id="habilidades" data-reveal>
-      <div class="section__head">
-        <h2>Habilidades</h2>
-        <p class="section__intro">Seis competências essenciais para uma leitura rápida. O restante está disponível para quem quiser conhecer meu perfil em profundidade.</p>
+    <div class="facts-bar">
+      <dl class="wrap facts">
+        <div><svg class="icon" aria-hidden="true"><use href="#pin"/></svg><dt>Localização</dt><dd>Aparecida de Goiânia, GO</dd></div>
+        <div><svg class="icon" aria-hidden="true"><use href="#book"/></svg><dt>Escolaridade</dt><dd>1º ano do Ensino Médio</dd></div>
+        <div><svg class="icon" aria-hidden="true"><use href="#bag"/></svg><dt>Objetivo</dt><dd>Estágio ou Jovem Aprendiz</dd></div>
+      </dl>
+    </div>
+    <div class="wrap about-layout">
+      <section id="sobre" aria-labelledby="about-title">
+        <h2 id="about-title">Sobre <em>mim.</em></h2>
+        <p class="about-lead">Sou dedicado, responsável e organizado. Tenho facilidade para trabalhar em equipe.</p>
+        <p>Tenho facilidade para aprender a usar novas ferramentas. Quero colocar em prática o que estudei e contribuir no dia a dia com organização, atenção e respeito.</p>
+      </section>
+      <section id="formacao" class="education" aria-labelledby="edu-title">
+        <div class="edu-top"><svg class="icon" aria-hidden="true"><use href="#book"/></svg><h2 id="edu-title">Formação acadêmica</h2></div>
+        <h3>Ensino Médio</h3><p>1º ano <span aria-hidden="true">·</span> Em andamento</p>
+      </section>
+    </div>
+    <section class="section wrap divided" id="habilidades">
+      <div class="section-heading"><h2>Habilidades<span>.</span></h2></div>
+      <div class="skills">
+        <details open><summary><svg class="icon" aria-hidden="true"><use href="#stack"/></svg>Administração e atendimento</summary><dl>
+          <dt>Rotinas administrativas</dt><dd>Organização de documentos, apoio em processos e uso de sistemas.</dd>
+          <dt>Planilhas e documentos</dt><dd>Excel, Word e PowerPoint para elaborar planilhas e apresentações.</dd>
+          <dt>Atendimento e vendas</dt><dd>Atendimento ao cliente, telemarketing, vendas e comunicação por e-mail.</dd>
+          <dt>Auxílio financeiro</dt><dd>Noções de rotinas financeiras, organização e contabilidade fiscal básica.</dd>
+        </dl></details>
+        <details><summary><svg class="icon" aria-hidden="true"><use href="#screen"/></svg>Informática</summary><dl>
+          <dt>Sistemas operacionais</dt><dd>Conhecimentos em Windows, Linux e macOS.</dd><dt>Informática e internet</dt><dd>Facilidade com computadores, ferramentas online e novos sistemas.</dd>
+        </dl></details>
+        <details><summary><svg class="icon" aria-hidden="true"><use href="#team"/></svg>Perfil profissional</summary><dl>
+          <dt>Organização e responsabilidade</dt><dd>Dedicação, paciência e respeito nas tarefas do dia a dia.</dd><dt>Trabalho em equipe</dt><dd>Colaboração, adaptabilidade e atenção.</dd>
+        </dl></details>
+        <details><summary><svg class="icon" aria-hidden="true"><use href="#globe"/></svg>Idiomas</summary><dl>
+          <dt>Português</dt><dd>Nativo.</dd><dt>Inglês</dt><dd>Intermediário/avançado, desenvolvido com estudos independentes e videoaulas.</dd>
+        </dl></details>
       </div>
-
-      <div class="course-view-switch" role="group" aria-label="Escolha quais habilidades deseja visualizar">
-        <button class="course-mode-option is-active" id="showSkillHighlights" type="button" aria-pressed="true" aria-controls="skillsGrid skillTabs"><i class="bi bi-stars" aria-hidden="true"></i><span>Somente os destaques</span></button>
-        <button class="course-mode-option course-mode-option--all" id="toggleSkills" type="button" aria-pressed="false" aria-expanded="false" aria-controls="skillsGrid skillTabs"><i class="bi bi-grid-3x3-gap-fill" aria-hidden="true"></i><span>Todas as habilidades</span><i class="bi bi-chevron-right toggle-icon" aria-hidden="true"></i></button>
-      </div>
-      <div class="skill-tabs is-detail-control" id="skillTabs" role="tablist" aria-label="Categorias de habilidades" hidden>
-        <button class="skill-tab is-active" data-skill-tab="todos" type="button" role="tab" aria-selected="true">Todos</button>
-        <button class="skill-tab" data-skill-tab="admin" type="button" role="tab" aria-selected="false">Administrativo</button>
-        <button class="skill-tab" data-skill-tab="tech" type="button" role="tab" aria-selected="false">Tecnologia</button>
-        <button class="skill-tab" data-skill-tab="soft" type="button" role="tab" aria-selected="false">Comportamental</button>
-        <button class="skill-tab" data-skill-tab="lang" type="button" role="tab" aria-selected="false">Idiomas</button>
-      </div>
-
-      <div class="skills-grid is-compact" id="skillsGrid">
-        <article class="skill-card interactive-card" data-category="admin" data-featured><i class="bi bi-folder2-open skill-icon" aria-hidden="true"></i><h3>Rotinas administrativas</h3><p>Organização de documentos, apoio em processos e uso de sistemas.</p></article>
-        <article class="skill-card interactive-card" data-category="admin" data-featured><i class="bi bi-file-earmark-spreadsheet skill-icon" aria-hidden="true"></i><h3>Planilhas e documentos</h3><p>Excel, Word, PowerPoint, elaboração de planilhas e apresentações.</p></article>
-        <article class="skill-card interactive-card" data-category="admin" data-featured><i class="bi bi-headset skill-icon" aria-hidden="true"></i><h3>Atendimento e vendas</h3><p>Atendimento ao cliente, telemarketing, vendas e comunicação por e-mail.</p></article>
-        <article class="skill-card interactive-card" data-category="admin"><i class="bi bi-graph-up-arrow skill-icon" aria-hidden="true"></i><h3>Auxílio financeiro</h3><p>Noções de rotinas financeiras, organização e contabilidade fiscal básica.</p></article>
-        <article class="skill-card interactive-card" data-category="tech"><i class="bi bi-pc-display skill-icon" aria-hidden="true"></i><h3>Sistemas operacionais</h3><p>Conhecimentos em Windows, Linux e macOS.</p></article>
-        <article class="skill-card interactive-card" data-category="tech" data-featured><i class="bi bi-globe2 skill-icon" aria-hidden="true"></i><h3>Informática e internet</h3><p>Facilidade com computadores, ferramentas online e aprendizado de novos sistemas.</p></article>
-        <article class="skill-card interactive-card" data-category="soft" data-featured><i class="bi bi-person-check-fill skill-icon" aria-hidden="true"></i><h3>Perfil profissional</h3><p>Responsabilidade, organização, dedicação, paciência e respeito.</p></article>
-        <article class="skill-card interactive-card" data-category="soft"><i class="bi bi-people-fill skill-icon" aria-hidden="true"></i><h3>Trabalho em equipe</h3><p>Colaboração, adaptabilidade, atenção e facilidade para aprender.</p></article>
-        <article class="skill-card interactive-card gold-accent" data-category="lang"><i class="bi bi-translate skill-icon" aria-hidden="true"></i><h3>Idiomas</h3><p>Português nativo e inglês intermediário/avançado, desenvolvido por meio de estudos independentes e videoaulas.</p></article>
-      </div>
-      <p class="filter-status" id="skillFilterStatus" aria-live="polite"></p>
     </section>
-
-    <section class="section" id="cursos" data-reveal>
-      <div class="section__head">
-        <h2>Cursos</h2>
-        <p class="section__intro">Uma seleção estratégica de formações para uma leitura rápida, com o catálogo completo disponível em um clique.</p>
-      </div>
-      <div class="course-view-switch" role="group" aria-label="Escolha quais cursos deseja visualizar">
-        <button class="course-mode-option is-active" id="showCourseHighlights" type="button" aria-pressed="true" aria-controls="card-catalog courseToolbar"><i class="bi bi-stars" aria-hidden="true"></i><span>Somente os destaques</span></button>
-        <button class="course-mode-option course-mode-option--all" id="toggleCourses" type="button" aria-pressed="false" aria-expanded="false" aria-controls="card-catalog courseToolbar"><i class="bi bi-journal-bookmark-fill" aria-hidden="true"></i><span>Explorar todos os cursos</span><i class="bi bi-chevron-right toggle-icon" aria-hidden="true"></i></button>
-      </div>
-      <div class="course-toolbar" id="courseToolbar" hidden>
-        <label class="course-search">
-          <span class="visually-hidden">Buscar curso pelo nome</span>
-          <i class="bi bi-search" aria-hidden="true"></i>
-          <input type="search" id="courseSearch" placeholder="Buscar curso pelo nome…" autocomplete="off">
-        </label>
-        <div class="filter-row" id="filterRow"></div>
-      </div>
-      <div class="card-catalog" id="card-catalog"></div>
-    </section>
-
-    <section class="section section--contact" id="contato" data-reveal>
-      <div class="contact-panel">
-        <h2>Vamos conversar?</h2>
-        <p>Estou disponível para oportunidades de estágio ou como Jovem Aprendiz em Aparecida de Goiânia e região.</p>
-        <div class="contact-actions">
-          <a class="btn btn--whatsapp magnetic" href="https://wa.me/5564992411873?text=Ol%C3%A1%2C%20Gustavo!%20Vi%20seu%20curr%C3%ADculo%20online%20e%20gostaria%20de%20conversar%20sobre%20uma%20oportunidade%20profissional.%20Podemos%20falar%3F" target="_blank" rel="noopener noreferrer" aria-label="Conversar com Gustavo pelo WhatsApp, abre em nova aba"><i class="bi bi-whatsapp" aria-hidden="true"></i> Falar pelo WhatsApp <i class="bi bi-arrow-up-right btn__arrow" aria-hidden="true"></i></a>
-          <a class="btn btn--ghost magnetic" href="mailto:gustavomirandabueno@icloud.com"><i class="bi bi-envelope-fill" aria-hidden="true"></i> Enviar e-mail</a>
-          <a class="btn btn--ghost magnetic" id="downloadResume" href="assets/curriculo-gustavo.pdf" download="Curriculo-Gustavo-Miranda-Bueno.pdf"><i class="bi bi-download" aria-hidden="true"></i><span>Salvar currículo</span></a>
+    <section class="section wrap divided" id="cursos">
+      <h2>Cursos<span>.</span></h2>
+      <div class="catalog">
+        <div class="course-results-head">
+          <p id="course-count" role="status" aria-atomic="true"></p>
+          <div id="course-pager" role="group" aria-label="Páginas de cursos" hidden>
+            <button type="button" id="course-prev" aria-label="Página anterior" aria-controls="course-list"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+            <button type="button" id="course-next" aria-label="Próxima página" aria-controls="course-list"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+          </div>
         </div>
-        <div class="contact-details">
-          <span><i class="bi bi-geo-alt-fill" aria-hidden="true"></i> Aparecida de Goiânia — GO</span>
-          <button type="button" data-copy="(64) 99241-1873"><i class="bi bi-telephone-fill" aria-hidden="true"></i> (64) 99241-1873 <i class="bi bi-copy" aria-hidden="true"></i></button>
-          <button type="button" data-copy="gustavomirandabueno@icloud.com"><i class="bi bi-envelope-fill" aria-hidden="true"></i> gustavomirandabueno@icloud.com <i class="bi bi-copy" aria-hidden="true"></i></button>
+        <ul id="course-list" aria-label="Cursos">
+          <li class="course-row"><span class="course-provider">CNI</span><h3 class="course-title">Auxiliar Administrativo</h3></li>
+          <li class="course-row"><span class="course-provider">CNI</span><h3 class="course-title">Word</h3></li>
+          <li class="course-row"><span class="course-provider">CNI</span><h3 class="course-title">Excel</h3></li>
+          <li class="course-row"><span class="course-provider">CNI</span><h3 class="course-title">PowerPoint</h3></li>
+          <li class="course-row"><span class="course-provider">Udemy</span><h3 class="course-title">Windows, Linux e macOS</h3></li>
+          <li class="course-row"><span class="course-provider">Edoofica</span><h3 class="course-title">Aprendendo a Aprender</h3></li>
+          <li class="course-row"><span class="course-provider">CNI</span><h3 class="course-title">Auxiliar Financeiro</h3></li>
+          <li class="course-row"><span class="course-provider">Edoofica</span><h3 class="course-title">Direito dos Jovens Trabalhadores</h3></li>
+          <li class="course-row"><span class="course-provider">Edoofica</span><h3 class="course-title">Entrevista de Sucesso</h3></li>
+          <li class="course-row"><span class="course-provider">Udemy</span><h3 class="course-title">Introdução ao Web Hacking</h3><small>11 horas</small></li>
+          <li class="course-row"><span class="course-provider">Udemy</span><h3 class="course-title">Java completo: OO, UML, JDBC, JavaFX, Spring Boot, JPA, Hibernate, MySQL e MongoDB</h3><small>54 horas</small></li>
+          <li class="course-row"><span class="course-provider">CNI</span><h3 class="course-title">Telemarketing</h3></li>
+          <li class="course-row"><span class="course-provider">CNI</span><h3 class="course-title">Vendas</h3></li>
+        </ul>
+      </div>
+    </section>
+    <section id="contato" class="contact">
+      <div class="wrap contact-inner">
+        <div><h2>Vamos <em>conversar?</em></h2><p>Estou disponível para oportunidades em Aparecida de Goiânia e região.</p></div>
+        <div class="contact-links">
+          <a href="mailto:gustavomirandabueno@icloud.com"><span>E-mail<strong>gustavomirandabueno@icloud.com</strong></span><svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+          <a href="https://wa.me/5564992411873"><span>WhatsApp<strong>(64) 99241-1873</strong></span><svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
         </div>
       </div>
     </section>
   </main>
-
-  <footer class="site-footer">
-    <p>Gustavo Miranda Bueno © 2026</p>
-    <a href="#topo">Voltar ao topo <i class="bi bi-arrow-up" aria-hidden="true"></i></a>
-  </footer>
-
-  <script src="script.js?v=20260805-final-modular-2"></script>
+  <footer class="wrap footer"><span>Gustavo Miranda Bueno</span><a href="#topo">Voltar ao topo <span aria-hidden="true">↑</span></a></footer>
 </body>
 </html>
